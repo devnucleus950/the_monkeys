@@ -43,7 +43,7 @@ export const HorizontalFeatureCard = ({ blog }: { blog: MetaBlog }) => {
             <BlogImage
               title={title}
               image={image}
-              className='group-hover:scale-[1.03] transition-transform duration-700 ease-out'
+              className='group-hover:scale-[1.03] transition-transform duration-700 ease-out object-cover object-left'
             />
           )}
         </Link>
